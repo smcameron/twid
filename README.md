@@ -66,3 +66,7 @@ Harness options:
 ./twid_harness -o out -c 100 -r 44100 -s all
 ./twid_harness -c 10 -o out_10ms -s idle_and_revs
 ```
+
+## License
+
+This project is released into the public domain under [The Unlicense](LICENSE).
